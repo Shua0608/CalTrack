@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="8" alignment="CENTER" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.CalorieController">
+    <children>
+        <Label text="Calorie Logger"/>
+        <TextField fx:id="foodNameField" promptText="Food name"/>
+        <TextField fx:id="caloriesField" promptText="Calories per serving"/>
+        <TextField fx:id="servingsField" promptText="Servings"/>
+        <Button text="Add Entry" onAction="#onAddClick"/>
+        <Label fx:id="totalLabel" text="Total calories: 0"/>
+        <ListView fx:id="listView" prefHeight="200" prefWidth="300"/>
+    </children>
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+</VBox>

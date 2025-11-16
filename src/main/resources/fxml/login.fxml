@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.LoginController">
+    <children>
+        <Label text="CalTrack Login" />
+        <TextField fx:id="usernameField" promptText="Username"/>
+        <PasswordField fx:id="passwordField" promptText="Password"/>
+        <Button text="Login" onAction="#onLoginClick"/>
+        <Label fx:id="messageLabel"/>
+    </children>
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+</VBox>
